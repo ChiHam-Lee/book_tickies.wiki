@@ -203,8 +203,7 @@ Connection con= java.sql.DriverManager.getConnection("jdbc:mysql://localhost:330
 购票失败（支付过程中被别人抢先购票）会跳转回选座界面，成功则跳到购票信息界面。
  
  点击返回选座界面，可看到选择座位已变化。
- 
-七丶心得体会
+
 
 
 
